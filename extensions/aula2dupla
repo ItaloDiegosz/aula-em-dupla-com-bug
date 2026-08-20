@@ -6,7 +6,7 @@ def subtrair(a, b):
 
 def multiplicar(a, b):
     # BUG: O operador usado abaixo é de adição (+), mas deveria ser multiplicação (*)
-    return a + b
+    return a + b #aqui e pra multiplicar mais mostra que e pra somar
 
 def dividir(a, b):
     if b == 0:
